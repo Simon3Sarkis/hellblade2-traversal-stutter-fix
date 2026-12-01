@@ -110,6 +110,12 @@ Marked `GLIDEPATH` in the source.
   Reflex is left to the game.
 - This game's profiles: `profiles/Hellblade2-OptionB.ini` (shipped as `glidepath.ini`)
   and `profiles/Hellblade2.ini` (Option A).
+- 0.4.1: stand-in pipelines pass the private data mods attach to pipelines on to the
+  real pipeline (a D3D12 wrapper mod, RE4RS, crashed the game with it kept on the
+  stand-in), and turn themselves off when a `d3d12.dll` mod runs on Windows' own D3D12Core
+  (`[Shaders] AsyncWithD3D12Mod = 1` forces them on); the recorded pipelines file is moved
+  aside only by the game itself (another program that loads the DLL, such as a game's crash
+  reporter, could move it while the game was still writing it).
 
 ## Credits
 
